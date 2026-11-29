@@ -1,6 +1,7 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
-_commit: v1.4.0
+_commit: v1.6.0
 _src_path: https://github.com/Dr-Blank/ha-integration-ci
+default_branch: main
 description: local bluetooth le control for exicom spin ev chargers
 license: MIT
 mypy_untyped_modules:
